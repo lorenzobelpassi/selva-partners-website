@@ -32,19 +32,19 @@
 .wordmark strong{font-size:clamp(110px,19vw,310px)}
 .small-brand{font-size:30px}
 .small-brand span{font-size:8px}
-.button,.results .button{background:transparent;color:inherit;border:0;padding:14px 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px;transition:opacity .2s}
-.button:hover,.results .button:hover{background:transparent;transform:none;opacity:.75}
+.button,.results .button{background:var(--blue);color:var(--paper);border:1px solid var(--blue);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.button:hover,.results .button:hover{background:var(--hover);transform:translateY(-2px)}
 .button .icon,.results .button .icon{color:inherit;filter:none}
-.nav-cta{padding:10px 0;min-height:44px}
-.hero-intro .button{padding:14px 0;gap:24px;text-align:left}
-.closing-bottom .button{padding:14px 0}
+.nav-cta{padding:12px 20px;min-height:44px}
+.hero-intro .button{padding:14px 20px;gap:24px;text-align:left}
+.closing-bottom .button{padding:14px 20px}
 .inquiry-form>.button{justify-content:space-between;text-align:left}
 @media(max-width:600px){
   .wordmark strong{font-size:28vw}
   .small-brand{font-size:26px}
   .small-brand span{font-size:7px}
-  .nav-cta{font-size:10px;padding:10px 0;gap:8px}
-  .hero-intro .button,.closing-bottom .button{padding:14px 0}
+  .nav-cta{font-size:10px;padding:10px 16px;gap:8px}
+  .hero-intro .button,.closing-bottom .button{padding:14px 18px}
 }
 .hero-intro .button{font-size:18px}
 @media(min-width:601px) and (max-width:1100px){.wordmark strong{font-size:17.2vw}}
@@ -59,3 +59,11 @@
 .stats .stat-value{font-size:clamp(28px,3.5vw,54px);letter-spacing:-.05em}
 .inline-link{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:850px){.contact-section .inquiry-form{grid-row:1}}
+
+/* Mobile: center section subheadings for a tighter, editorial rhythm. */
+@media(max-width:600px){
+  .proof h2,.service-intro h2,.results h2,.about-title h2,.closing h2,.contact-copy h1,.contact-note h2{text-align:center}
+  .section-label{justify-content:center}
+  .section-label span{display:none}
+  .service-intro .section-index{display:none}
+}
